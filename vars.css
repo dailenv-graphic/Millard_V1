@@ -1,0 +1,27 @@
+/* Figma Styles of your File */
+:root {
+  /* Colors */
+  /* Fonts */
+  /* Effects */
+  --textglow-box-shadow: 0px 0px 4px 0px rgba(255, 255, 255, 0.96);
+  --steps-box-shadow: 0px 0px 50px 0px rgba(0, 0, 0, 0.15);
+}
+/* Figma Color Variables of your File */
+:root,
+[data-colors-mode="mode-1"] {
+  /* mode-1 */
+  --neutral-white: #ffffff;
+  --blue-100: var(--blue-100);
+  --neutral-grey-60: var(--neutral-grey-60);
+  --blue-teal-100: #1fa6ac;
+  --violet: #7f76a3;
+  --blue-800: #1f2235;
+  --neutral-20: #dfe0e7;
+  --neutral-10: #f8f8f8;
+  --blue-300: #3e6294;
+  --neutral-50: #dfe0e7;
+  --blue-10: rgba(62, 98, 148, 0.1);
+  --blue-focus: #01eaff;
+  --blue-teal-10: #20b2b8;
+  --blue-500: #20406b;
+}
